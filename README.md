@@ -3,7 +3,7 @@
 # JongHo Lee
 
 **M.S. Student, Department of Artificial Intelligence @ [SKKU](https://aigs.skku.edu/aigs/index.do)**<br />
-`NLP` · `LLM Agent` · `Multimodal AI` · `Computer Vision`
+`NLP` · `LLM Agents` · `Multimodal AI` · `Computer Vision`
 
 <br />
 
@@ -40,7 +40,7 @@
       <h3>Research Interests</h3>
       <ul>
         <li>
-          <strong>LLM Agents</strong><br />
+          <strong>NLP & LLM Agents</strong><br />
           <sub>Reasoning, tool use, and evaluation pipelines</sub>
         </li>
         <li>
@@ -58,7 +58,7 @@
       <ul>
         <li><strong>M.S. in Artificial Intelligence</strong> <em>(Incoming)</em></li>
         <li><strong>B.S. in Data Science</strong> <em>(2021 – 2025)</em></li>
-        <li><strong>KRAFTON Jungle (SW-AI Lab)</strong> <em>(2025)</em><br /><sub>- Intensive CS fundamentals & engineering</sub></li>
+        <li><strong>KRAFTON Jungle (SW-AI Lab)</strong> <em>(2025)</em><br /><sub>Intensive CS fundamentals & engineering</sub></li>
       </ul>
     </td>
   </tr>
@@ -67,10 +67,10 @@
 ### Selected Projects
 
 
-| Project                                                                                                           | Highlights                                                                                                                                                                                                                                                             |                          Links                          |
-| :---------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------: |
-| **sLLM Federated Learning &amp; Evaluation Pipeline**<br /><sub>`2024.09 – 2024.12` · Encouragement Award</sub> | • Benchmarked federated learning vs. standalone training on sLLMs<br />• Extended Flask inference to dynamically load base models with **PEFT** adapters without re-uploading<br />• Built Pandas/Matplotlib evaluation visualizations across domains and FL rounds |                [Notion](YOUR_NOTION_URL)                |
-| **WhereToPut — Web-based 3D Interior Simulator**<br /><sub>`2025.08 – 2025.10` · KRAFTON Jungle</sub>          | • Built an AI **2D Image → 3D (GLB)** pipeline with **TRELLIS** &amp; Replicate API<br />• Implemented AWS S3 asset storage and DB URL reuse to reduce generation overhead<br />• Automated furniture catalog crawling and shopping-link integration via Selenium   | [GitHub](YOUR_REPO_URL)<br />[YouTube](YOUR_YOUTUBE_URL) |
+| Project                                                                                                           | Highlights                                                                                                                                                                                                                                                             |                                                                       Links                                                                       |
+| :---------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------------------------------------------------------------------------: |
+| **sLLM Federated Learning &amp; Evaluation Pipeline**<br /><sub>`2024.09 – 2024.12` · Encouragement Award</sub> | • Benchmarked federated learning vs. standalone training on sLLMs<br />• Extended Flask inference to dynamically load base models with **PEFT** adapters without re-uploading<br />• Built Pandas/Matplotlib evaluation visualizations across domains and FL rounds |             [Notion]([YOUR_NOTION_URL](https://generated-ghost-3df.notion.site/sLLM-6cb5a6ce568183a89b5c01c082fc0bc0)YOUR_NOTION_UR)             |
+| **WhereToPut — Web-based 3D Interior Simulator**<br /><sub>`2025.08 – 2025.10` · KRAFTON Jungle</sub>          | • Built an AI**2D Image → 3D (GLB)** pipeline with **TRELLIS** &amp; Replicate API<br />• Implemented AWS S3 asset storage and DB URL reuse to reduce generation overhead<br />• Automated furniture catalog crawling and shopping-link integration via Selenium   | [GitHub]([YOUR_REPO_URL](https://github.com/KJ-9th-NMM-Team2/wheretoput)YOUR_REPO_UR)<br />[YouTube](https://www.youtube.com/watch?v=th9PeXoU-x8) |
 
 <br />
 
@@ -87,8 +87,8 @@
       <h3>Activities</h3>
       <ul>
         <li>
-          <strong>NAVER Knowledge iN — Top 0.04%</strong> <em>(2011.08 – Present)</em><br />
-          <sub>English &amp; Math Q&amp;A volunteering · <a href="https://kin.naver.com/profile/index.naver?u=reME4HYq1VFrQKwY1ckY77TV%2B6xCezX%2FlL25saedmQs%3D">Profile</a></sub>
+          <strong>NAVER Knowledge iN</strong> <em>(2011.08 – Present)</em><br />
+          <em>Top 0.04% · English & Math Q&A volunteering · <a href="https://kin.naver.com/profile/index.naver?u=reME4HYq1VFrQKwY1ckY77TV%2B6xCezX%2FlL25saedmQs%3D">Profile</a></em>
         </li>
       </ul>
     </td>
