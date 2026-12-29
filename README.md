@@ -5,17 +5,35 @@
 **M.S. Student, Department of Artificial Intelligence @ SKKU**
 `NLP` · `LLM Agent` · `Multimodal AI` · `Computer Vision`
 
+<br />
+
 <p>
-  <a href="mailto:zx546800@naver.com">Email</a> ·
-  <!-- <a href="PORTFOLIO_URL">Portfolio</a> · -->
-  <!-- · <a href="GOOGLE_SCHOLAR_URL">Google Scholar</a> -->
+  <a href="mailto:zx546800@naver.com">
+    <img src="https://custom-icon-badges.demolab.com/badge/zx546800@naver.com-18181B?style=flat-square&logo=mail&logoColor=white" alt="Email" />
+  </a>
+  <a href="tel:010-7653-2390">
+    <img src="https://custom-icon-badges.demolab.com/badge/010--7653--2390-18181B?style=flat-square&logo=device-mobile&logoColor=white" alt="Phone" />
+  </a>
+  <!--
+  <a href="PORTFOLIO_URL">
+    <img src="https://custom-icon-badges.demolab.com/badge/Portfolio-18181B?style=flat-square&logo=link-external&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="GOOGLE_SCHOLAR_URL">
+    <img src="https://img.shields.io/badge/Google_Scholar-18181B?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+  </a>
+  -->
 </p>
+
+<br />
+
+<a href="https://solved.ac/ssumday24">
+  <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=ssumday24" alt="Solved.ac 프로필" />
+</a>
 
 </div>
 
-[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=ssumday24)](https://solved.ac/ssumday24)
-
 <br />
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -29,9 +47,9 @@
     <td width="50%" valign="top">
       <h3>Background</h3>
       <ul>
-        <li><strong>M.S. in Artificial Intelligence</strong> <em>(Incoming)</em><br /><sub></sub></li>
-        <li><strong>B.S. in Data Science</strong><em> (2021 – 2025)</em><br /><sub></sub></li>
-        <li><strong>KRAFTON Jungle (SW-AI Lab) </strong> <em>(2025)</em><br /><sub> - Intensive CS fundamentals & engineering</sub></li>
+        <li><strong>M.S. in Artificial Intelligence</strong> <em>(Incoming)</em></li>
+        <li><strong>B.S. in Data Science</strong> <em>(2021 – 2025)</em></li>
+        <li><strong>KRAFTON Jungle (SW-AI Lab)</strong> <em>(2025)</em><br /><sub>- Intensive CS fundamentals & engineering</sub></li>
       </ul>
     </td>
   </tr>
@@ -40,18 +58,42 @@
 ### Selected Projects
 
 
-| Project                                                                                                             | Highlights                                                                                                                                                                                                                                                             |                          Links                          |
-| :------------------------------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------: |
-| **sLLM Federated Learning &amp; Evaluation Pipeline**<br /><sub>`2024.09 – 2024.12` · Encouragement Award </sub> | • Benchmarked federated learning vs. standalone training on sLLMs<br />• Extended Flask inference to dynamically load base models with **PEFT** adapters without re-uploading<br />• Built Pandas/Matplotlib evaluation visualizations across domains and FL rounds |                [Notion](YOUR_NOTION_URL)                |
-| WhereToPut — Web-based 3D Interior Simulator<br /><sub>`2025.08 – 2025.10` · KRAFTON Jungle </sub>              | • Built an AI**2D Image → 3D (GLB)** pipeline with **TRELLIS** &amp; Replicate API<br />• Implemented AWS S3 asset storage and DB URL reuse to reduce generation overhead<br />• Automated furniture catalog crawling and shopping-link integration via Selenium   | [GitHub](YOUR_REPO_URL)<br />[YouTube](YOUR_YOUTUBE_URL) |
+| Project                                                                                                           | Highlights                                                                                                                                                                                                                                                             |                          Links                          |
+| :---------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------: |
+| **sLLM Federated Learning &amp; Evaluation Pipeline**<br /><sub>`2024.09 – 2024.12` · Encouragement Award</sub> | • Benchmarked federated learning vs. standalone training on sLLMs<br />• Extended Flask inference to dynamically load base models with **PEFT** adapters without re-uploading<br />• Built Pandas/Matplotlib evaluation visualizations across domains and FL rounds |                [Notion](YOUR_NOTION_URL)                |
+| **WhereToPut — Web-based 3D Interior Simulator**<br /><sub>`2025.08 – 2025.10` · KRAFTON Jungle</sub>          | • Built an AI**2D Image → 3D (GLB)** pipeline with **TRELLIS** &amp; Replicate API<br />• Implemented AWS S3 asset storage and DB URL reuse to reduce generation overhead<br />• Automated furniture catalog crawling and shopping-link integration via Selenium   | [GitHub](YOUR_REPO_URL)<br />[YouTube](YOUR_YOUTUBE_URL) |
 
 ### Tech &amp; Tools
 
 <p>
-  <code>Python</code> <code>JavaScript</code> <code>PostgreSQL</code> <code>AWS</code> <code>Claude Code</code> <code>PyTorch</code> <code>Hugging Face</code>
+  <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://custom-icon-badges.demolab.com/badge/AWS-18181B?style=flat-square&logo=aws&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Claude_Code-18181B?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/PyTorch-18181B?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging_Face-18181B?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,postgres,aws,flask&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=py,js,postgres,aws,flask&theme=light" alt="Tech Stack" />
-</picture>
+<br />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Certifications</h3>
+      <ul>
+        <li><strong>SQLD</strong> <em>(SQL Developer)</em>  </li>
+        <li><strong>ADsP</strong> <em>(Advanced Data Analytics Semi-Professional)</em> </li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Activities</h3>
+      <ul>
+        <li>
+          <strong>NAVER Knowledge iN — Top 0.04%</strong> <em>(2011.08 – Present)</em><br />
+          <sub>English & Math Q&A volunteering · 1,469 answers · 84.9% acceptance rate · <a href="YOUR_NAVER_KIN_URL">Profile</a></sub>
+        </li>
+      </ul>
+    </td>
+  </tr>
+</table>
