@@ -38,7 +38,7 @@ $\color{#CE9178}{\texttt{NLP}}$ · $\color{#CE9178}{\texttt{LLM Agents}}$ · $\c
       <h3>Research Interests</h3>
       <ul>
         <li>
-          <strong>NLP &amp; LLM Agents</strong><br />
+          <strong>NLP & LLM Agents</strong><br />
           <sub>- Reasoning, tool use, and evaluation pipelines</sub>
         </li>
         <li>
@@ -58,7 +58,7 @@ $\color{#CE9178}{\texttt{NLP}}$ · $\color{#CE9178}{\texttt{LLM Agents}}$ · $\c
         <li><strong>B.S. in Data Science</strong> <em>(2021 – 2025)</em></li>
         <li>
           <strong>KRAFTON Jungle (SW-AI Lab)</strong> <em>(2025)</em><br />
-          &nbsp;&nbsp;&nbsp;<sub>Intensive CS fundamentals &amp; engineering</sub>
+             <sub>- Intensive CS fundamentals & engineering</sub>
         </li>
       </ul>
     </td>
@@ -68,10 +68,10 @@ $\color{#CE9178}{\texttt{NLP}}$ · $\color{#CE9178}{\texttt{LLM Agents}}$ · $\c
 ### Selected Projects
 
 
-| Project                                                                                                           | Highlights                                                                                                                                                                                                                                                             |                                                                       Links                                                                       |
-| :---------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------------------------------------------------------------------------: |
-| **sLLM Federated Learning &amp; Evaluation Pipeline**<br /><sub>`2024.09 – 2024.12` · Encouragement Award</sub> | • Benchmarked federated learning vs. standalone training on sLLMs<br />• Extended Flask inference to dynamically load base models with **PEFT** adapters without re-uploading<br />• Built Pandas/Matplotlib evaluation visualizations across domains and FL rounds | [Notion](https://generated-ghost-3df.notion.site/sLLM-6cb5a6ce568183a89b5c01c082fc0bc0) |
-| **WhereToPut — Web-based 3D Interior Simulator**<br /><sub>`2025.08 – 2025.10` · KRAFTON Jungle</sub> | • Built an AI **2D Image → 3D (GLB)** pipeline with **TRELLIS** &amp; Replicate API<br />• Implemented AWS S3 asset storage and DB URL reuse to reduce generation overhead<br />• Automated furniture catalog crawling and shopping-link integration via Selenium | [GitHub](https://github.com/KJ-9th-NMM-Team2/wheretoput)<br />[YouTube](https://www.youtube.com/watch?v=th9PeXoU-x8) |
+| Project                                                                                                           | Highlights                                                                                                                                                                                                                                                             |                                                        Links                                                        |
+| :---------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------: |
+| **sLLM Federated Learning &amp; Evaluation Pipeline**<br /><sub>`2024.09 – 2024.12` · Encouragement Award</sub> | • Benchmarked federated learning vs. standalone training on sLLMs<br />• Extended Flask inference to dynamically load base models with **PEFT** adapters without re-uploading<br />• Built Pandas/Matplotlib evaluation visualizations across domains and FL rounds |               [Notion](https://generated-ghost-3df.notion.site/sLLM-6cb5a6ce568183a89b5c01c082fc0bc0)               |
+| **WhereToPut — Web-based 3D Interior Simulator**<br /><sub>`2025.08 – 2025.10` · KRAFTON Jungle</sub>          | • Built an AI**2D Image → 3D (GLB)** pipeline with **TRELLIS** &amp; Replicate API<br />• Implemented AWS S3 asset storage and DB URL reuse to reduce generation overhead<br />• Automated furniture catalog crawling and shopping-link integration via Selenium   | [GitHub](https://github.com/KJ-9th-NMM-Team2/wheretoput)<br />[YouTube](https://www.youtube.com/watch?v=th9PeXoU-x8) |
 
 <br />
 
