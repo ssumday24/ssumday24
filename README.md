@@ -3,7 +3,7 @@
 # JongHo Lee
 
 **M.S. Student, Department of Artificial Intelligence @ [SKKU](https://aigs.skku.edu/aigs/index.do)**<br />
-$\color{#CE9178}{\texttt{NLP}}$ · $\color{#CE9178}{\texttt{LLM Agents}}$ · $\color{#CE9178}{\texttt{Multimodal AI}}$ · $\color{#CE9178}{\texttt{Computer Vision}}$
+`NLP` · `LLM Agents` · `Multimodal AI` · `Computer Vision`
 
 <p>
   <a href="mailto:zx546800@naver.com">
