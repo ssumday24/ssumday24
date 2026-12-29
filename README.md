@@ -2,7 +2,7 @@
 
 # JongHo Lee
 
-**M.S. Student, Department of Artificial Intelligence @ SKKU**
+**M.S. Student, Department of Artificial Intelligence @ [SKKU](https://aigs.skku.edu/aigs/index.do)**<br />
 `NLP` · `LLM Agent` · `Multimodal AI` · `Computer Vision`
 
 <br />
@@ -39,9 +39,18 @@
     <td width="50%" valign="top">
       <h3>Research Interests</h3>
       <ul>
-        <li><strong>LLM Agents</strong> — Reasoning, tool use, and evaluation pipelines</li>
-        <li><strong>Multimodal AI</strong> — Vision-language understanding and 2D-to-3D generation</li>
-        <li><strong>Computer Vision</strong> — Visual representation and generative modeling</li>
+        <li>
+          <strong>LLM Agents</strong><br />
+          <sub>Reasoning, tool use, and evaluation pipelines</sub>
+        </li>
+        <li>
+          <strong>Multimodal AI</strong><br />
+          <sub>Vision-language understanding and 2D-to-3D generation</sub>
+        </li>
+        <li>
+          <strong>Computer Vision</strong><br />
+          <sub>Visual representation and generative modeling</sub>
+        </li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -61,7 +70,30 @@
 | Project                                                                                                           | Highlights                                                                                                                                                                                                                                                             |                          Links                          |
 | :---------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------: |
 | **sLLM Federated Learning &amp; Evaluation Pipeline**<br /><sub>`2024.09 – 2024.12` · Encouragement Award</sub> | • Benchmarked federated learning vs. standalone training on sLLMs<br />• Extended Flask inference to dynamically load base models with **PEFT** adapters without re-uploading<br />• Built Pandas/Matplotlib evaluation visualizations across domains and FL rounds |                [Notion](YOUR_NOTION_URL)                |
-| **WhereToPut — Web-based 3D Interior Simulator**<br /><sub>`2025.08 – 2025.10` · KRAFTON Jungle</sub>          | • Built an AI**2D Image → 3D (GLB)** pipeline with **TRELLIS** &amp; Replicate API<br />• Implemented AWS S3 asset storage and DB URL reuse to reduce generation overhead<br />• Automated furniture catalog crawling and shopping-link integration via Selenium   | [GitHub](YOUR_REPO_URL)<br />[YouTube](YOUR_YOUTUBE_URL) |
+| **WhereToPut — Web-based 3D Interior Simulator**<br /><sub>`2025.08 – 2025.10` · KRAFTON Jungle</sub>          | • Built an AI **2D Image → 3D (GLB)** pipeline with **TRELLIS** &amp; Replicate API<br />• Implemented AWS S3 asset storage and DB URL reuse to reduce generation overhead<br />• Automated furniture catalog crawling and shopping-link integration via Selenium   | [GitHub](YOUR_REPO_URL)<br />[YouTube](YOUR_YOUTUBE_URL) |
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Certifications</h3>
+      <ul>
+        <li><strong>SQLD</strong> <em>(SQL Developer)</em></li>
+        <li><strong>ADsP</strong> <em>(Advanced Data Analytics Semi-Professional)</em></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Activities</h3>
+      <ul>
+        <li>
+          <strong>NAVER Knowledge iN — Top 0.04%</strong> <em>(2011.08 – Present)</em><br />
+          <sub>English &amp; Math Q&amp;A volunteering · <a href="https://kin.naver.com/profile/index.naver?u=reME4HYq1VFrQKwY1ckY77TV%2B6xCezX%2FlL25saedmQs%3D">Profile</a></sub>
+        </li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ### Tech &amp; Tools
 
@@ -74,26 +106,3 @@
   <img src="https://img.shields.io/badge/PyTorch-18181B?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
   <img src="https://img.shields.io/badge/Hugging_Face-18181B?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
 </p>
-
-<br />
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Certifications</h3>
-      <ul>
-        <li><strong>SQLD</strong> <em>(SQL Developer)</em>  </li>
-        <li><strong>ADsP</strong> <em>(Advanced Data Analytics Semi-Professional)</em> </li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Activities</h3>
-      <ul>
-        <li>
-          <strong>NAVER Knowledge iN — Top 0.04%</strong> <em>(2011.08 – Present)</em><br />
-          <sub>English & Math Q&A volunteering · 1,469 answers · 84.9% acceptance rate · <a href="YOUR_NAVER_KIN_URL">Profile</a></sub>
-        </li>
-      </ul>
-    </td>
-  </tr>
-</table>
